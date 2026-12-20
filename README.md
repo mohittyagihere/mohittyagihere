@@ -1,262 +1,215 @@
-<!--
-  MOHIT TYAGI | PROFILE README
-  Visual direction: NOIR / DIGITAL ARCHITECT
-  Palette: charcoal · ice white · electric cyan
--->
+&#x20;\<div align="center">
 
-<div align="center">
+\<!-- PIXEL-STYLE IDENTITY -->
 
-<a href="https://github.com/mohittyagihere">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:070A0F,55:101B29,100:123C4A&text=MOHIT%20TYAGI&fontColor=EAF7FF&fontSize=58&fontAlignY=38&desc=BUILDING%20WHAT%20I%20WISH%20EXISTED.&descAlignY=59&descSize=15&animation=fadeIn&stroke=4BDAE8&strokeWidth=1" width="100%" alt="Mohit Tyagi — Building what I wish existed" />
-</a>
+\<a href="[https://github.com/mohittyagihere](https://github.com/mohittyagihere)"> \<img src="[https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=25&duration=3500&pause=1200&color=FF762E&center=true&vCenter=true&width=850&height=90&lines=MOHIT+TYAGI](https://readme-typing-svg.demolab.com?font=Press+Start+2P\&size=25\&duration=3500\&pause=1200\&color=FF762E\&center=true\&vCenter=true\&width=850\&height=90\&lines=MOHIT+TYAGI)" alt="MOHIT TYAGI" /> \</a>
 
-<br/>
+\<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=65DDEB&center=true&vCenter=true&width=720&lines=Computer+Science+Undergraduate;Software+Development+%2F+Full+Stack+%2F+AI;Java+for+logic.+React+for+experiences.;Turning+curiosity+into+working+software." alt="Animated developer introduction" />
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=2&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0D1117\&height=2\&section=header)" width="100%"/>
 
-<br/><br/>
+# Hey, I'm Mohit Tyagi!
 
-<a href="https://github.com/mohittyagihere"><img src="https://img.shields.io/badge/GitHub-mohittyagihere-111820?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://linkedin.com/in/mohittyagihere"><img src="https://img.shields.io/badge/LinkedIn-Connect-111820?style=for-the-badge&logo=linkedin&logoColor=65DDEB" alt="LinkedIn"/></a>
-<a href="https://leetcode.com/u/mohittyagihere/"><img src="https://img.shields.io/badge/LeetCode-Problem_Solving-111820?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode"/></a>
-<a href="mailto:mohittyagihere@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-111820?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
+### B.Tech CSE Student | Java | DSA | Full Stack Development | AI
 
-<br/>
+*Building projects, solving problems, learning  AI and learning every day.*
 
-<img src="https://komarev.com/ghpvc/?username=mohittyagihere&style=flat-square&color=1D6572&label=PROFILE+VIEWS" alt="Profile views"/>
+\<br/>
 
-</div>
+\<a href="[https://github.com/mohittyagihere](https://github.com/mohittyagihere)">
+\<img src="[https://img.shields.io/badge/GITHUB-FF762E?style=for-the-badge&logo=github&logoColor=111111](https://img.shields.io/badge/GITHUB-FF762E?style=for-the-badge\&logo=github\&logoColor=111111)"/>
+\</a>
+\<a href="[https://leetcode.com/u/mohittyagihere/](https://leetcode.com/u/mohittyagihere/)">
+\<img src="[https://img.shields.io/badge/LEETCODE-FF762E?style=for-the-badge&logo=leetcode&logoColor=111111](https://img.shields.io/badge/LEETCODE-FF762E?style=for-the-badge\&logo=leetcode\&logoColor=111111)"/>
+\</a>
+\<a href="[https://github.com/mohittyagihere?tab=repositories](https://github.com/mohittyagihere?tab=repositories)">
+\<img src="[https://img.shields.io/badge/MY%20PROJECTS-FF762E?style=for-the-badge&logo=github&logoColor=111111](https://img.shields.io/badge/MY%20PROJECTS-FF762E?style=for-the-badge\&logo=github\&logoColor=111111)"/>
+\</a>
+
+\</div>
 
 ---
 
-<table>
-<tr>
-<td width="58%" valign="top">
+## ◈ ABOUT ME
 
-### `01 / THE PERSON`
+```java
+class MohitTyagi {
 
-I'm **Mohit**, a Computer Science undergraduate at **GLA University**, focused on software engineering, full-stack development, and AI.
+    String education = "B.Tech CSE @ GLA University";
+    String specialization = "Full Stack Development + AI";
+    String primaryLanguage = "Java";
 
-I like taking an idea from a rough sketch to a working product: shaping the interface, connecting real APIs, thinking through the data, and polishing the details that make software feel considered.
+    String[] interests = {
+        "Data Structures & Algorithms",
+        "Web Development",
+        "Artificial Intelligence",
+        "Building Real-World Projects"
+    };
 
-Currently building, learning, and sharpening my engineering fundamentals.
+    String philosophy = "Build. Learn. Repeat.";
 
-</td>
-<td width="42%" valign="top">
-
-### `02 / QUICK SIGNAL`
-
-```text
-BASE       Mathura, India
-STUDY      B.Tech · CSE
-FOCUS      Full Stack + AI
-GRADUATION 2029
-PRIMARY    Java
-CURRENT    RepoScope
-MODE       Build / Learn / Repeat
+}
 ```
 
-</td>
-</tr>
-</table>
-
-## `03 / WHAT I WORK WITH`
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,c,js,html,css,react,ts,bootstrap,tailwind,nodejs,express,mysql,postgres,sqlite,kotlin,androidstudio,git,github,vscode,vite&perline=7&theme=dark" alt="Technology icons" />
-</p>
-
-<div align="center">
-
-**Core focus:** Java · JavaScript · React · HTML/CSS · SQL · Git/GitHub  
-**Also exploring:** TypeScript · Node.js · Express · Python · Kotlin · Android development
-
-</div>
-
-> Tool icons represent technologies in my learning and project toolkit, not a claim of equal proficiency in every tool.
+- 🎓 Computer Science student at GLA University.
+- ☕ Learning Java and strengthening problem-solving skills.
+- 🌐 Exploring Full Stack Development.
+- 🤖 Interested in Artificial Intelligence.
+- 🚀 Turning ideas into projects and learning through building.
 
 ---
 
-## `04 / SELECTED BUILDS`
+## ◈ TECH STACK
 
-<div align="center">
+\<div align="center">
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**LANGUAGES**
 
-### ◈ RepoScope
-**GitHub exploration, with a wider lens.**
+\<img src="[https://skillicons.dev/icons?i=java,python,c,javascript&theme=dark](https://skillicons.dev/icons?i=java,python,c,javascript\&theme=dark)" />
 
-A React-based platform for exploring GitHub profiles and repositories, browsing source files and READMEs, reviewing commits and issues, and comparing public developer portfolios.
+**FRONTEND**
 
-`React` `Vite` `JavaScript` `GitHub REST API`
+\<img src="[https://skillicons.dev/icons?i=html,css,react&theme=dark](https://skillicons.dev/icons?i=html,css,react\&theme=dark)" />
 
-[![Repository](https://img.shields.io/badge/VIEW_SOURCE-REPOSCOPE-14232D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohittyagihere/REPOSCOPE)
+**DATABASE & DEVELOPMENT TOOLS**
 
-[![Live app](https://img.shields.io/badge/OPEN_LIVE_APP-reposcope--neon.vercel.app-123C4A?style=for-the-badge&logo=vercel&logoColor=white)](https://reposcope-neon.vercel.app)
+\<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=mysql,git,github,vscode\&theme=dark)" />
 
-</td>
-<td width="50%" valign="top">
-
-### ◈ SoundSpace
-**A music-first web experience.**
-
-A music-player web project exploring a dedicated listening experience and a modern, music-focused interface.
-
-`React` `JavaScript` `HTML` `CSS`
-
-**Status:** Project development / implementation details being refined.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ◈ Android Typing Test
-**Practice. Measure. Improve.**
-
-An Android typing-test application concept built around typing practice, user accounts, performance tracking, and a leaderboard.
-
-`Kotlin` `Jetpack Compose` `Room` `DataStore`
-
-**Status:** Previously developed / feature implementation to verify.
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ Tic Tac Toe
-**Small game. Real interaction.**
-
-A browser-based game built to practise frontend structure, styling, and JavaScript game logic.
-
-`HTML` `CSS` `JavaScript`
-
-[![Repository](https://img.shields.io/badge/VIEW_SOURCE-TIC_TAC_TOE-14232D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohittyagihere/tic-tac-toe)
-
-</td>
-</tr>
-</table>
-
-</div>
-
-<details>
-<summary><b>Other ideas and experiments</b> · click to expand</summary>
-<br/>
-
-- **DBMS Learn – GLA Edition** — an educational SQL-learning platform concept for beginner-friendly DBMS practice.
-- **School Management System** — a full-stack application project.
-- **Quick Commerce Website** — an e-commerce-oriented web project.
-- **QuizPilot AI** — an AI-focused educational project concept.
-
-These are shown as projects or concepts discussed/in development, not as a claim that every planned feature is complete.
-
-</details>
+\</div>
 
 ---
 
-## `05 / ENGINEERING IN PROGRESS`
+## ◈ WHAT I'M BUILDING
 
-<div align="center">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-| NOW | NEXT |
-|:---:|:---:|
-| Building practical full-stack projects | Deepen backend and database skills |
-| Strengthening Java + DSA | Ship more polished, documented projects |
-| Exploring AI-powered applications | Contribute to collaborative codebases |
+### 🟠 RepoScope
 
-</div>
+A developer-focused GitHub exploration dashboard.
 
-**My development bias:** real integrations over fake demos, usable interfaces over decoration, and clear documentation over mystery code.
+`React` `JavaScript` `GitHub API`
 
----
+[Explore my repositories →](https://github.com/mohittyagihere?tab=repositories)
 
-## `06 / PROOF OF WORK`
+\</td>
+\<td width="50%" valign="top">
 
-<div align="center">
+### 🟠 SoundSpace
 
-<table>
-<tr>
-<td align="center" width="33%">
-<img src="https://img.shields.io/badge/TOP_80-Deviathon_2.0-123C4A?style=for-the-badge&labelColor=0B1118" alt="Top 80 at Deviathon 2.0"/>
-<br/><sub>Qualified among the Top 80 teams</sub>
-</td>
-<td align="center" width="33%">
-<img src="https://img.shields.io/badge/87%25-NPTEL_ELITE-123C4A?style=for-the-badge&labelColor=0B1118" alt="NPTEL Elite 87 percent"/>
-<br/><sub>Ethics in Engineering Practice</sub>
-</td>
-<td align="center" width="33%">
-<img src="https://img.shields.io/badge/45_DAYS-FRONTEND_INTERNSHIP-123C4A?style=for-the-badge&labelColor=0B1118" alt="45 day frontend internship"/>
-<br/><sub>Pinnacle Labs · Jun–Jul 2026</sub>
-</td>
-</tr>
-</table>
+A modern music-player experience with a focus on interface and usability.
 
-**Also:** Class Representative, FD section · GLA University
+`React` `JavaScript` `CSS`
 
-</div>
+[Explore my repositories →](https://github.com/mohittyagihere?tab=repositories)
 
----
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-## `07 / GITHUB ACTIVITY`
+### 🟠 DBMS Learn GLA
 
-<div align="center">
+An interactive DBMS learning platform for SQL practice and database fundamentals.
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohittyagihere&bg_color=0B1118&color=65DDEB&line=36B7C8&point=EAF7FF&area=true&area_color=123C4A&hide_border=true&custom_title=THE%20CONTRIBUTION%20TIMELINE" alt="GitHub contribution activity graph"/>
+`React` `TypeScript` `SQL`
 
-<br/>
+[Explore my repositories →](https://github.com/mohittyagihere?tab=repositories)
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mohittyagihere&show_icons=true&hide_border=true&bg_color=0B1118&title_color=65DDEB&text_color=D7E5EC&icon_color=36B7C8&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohittyagihere&layout=compact&hide_border=true&bg_color=0B1118&title_color=65DDEB&text_color=D7E5EC&langs_count=8" alt="Most used languages"/>
+\</td>
+\<td width="50%" valign="top">
 
-<br/>
+### 🟠 QuizPilot AI
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=mohittyagihere&hide_border=true&background=0B1118&ring=65DDEB&fire=36B7C8&currStreakLabel=65DDEB&sideLabels=D7E5EC&currStreakNum=EAF7FF&sideNums=EAF7FF&dates=8195A3" alt="GitHub contribution streak"/>
+An educational project exploring AI-assisted quizzes and learning experiences.
 
-</div>
+`AI` `Web Development`
+
+[Explore my repositories →](https://github.com/mohittyagihere?tab=repositories)
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## `08 / PROBLEM SOLVING`
+## ◈ GITHUB STATISTICS
 
-<div align="center">
+\<div align="center">
 
-<a href="https://leetcode.com/u/mohittyagihere/">
-  <img src="https://leetcard.jacoblin.cool/mohittyagihere?theme=dark&font=Baloo&ext=heatmap" width="70%" alt="LeetCode profile statistics and activity heatmap"/>
-</a>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=mohittyagihere&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF762E&icon_color=FF762E&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=mohittyagihere\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=FF762E\&icon_color=FF762E\&text_color=FFFFFF)"/>
 
-<br/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mohittyagihere&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF762E&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=mohittyagihere\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=FF762E\&text_color=FFFFFF)"/>
 
-<sub>Java is my primary language for DSA practice. LeetCode card data is provided by a third-party service and may occasionally be unavailable.</sub>
+\<br/>\<br/>
 
-</div>
+\<img width="75%" src="[https://streak-stats.demolab.com?user=mohittyagihere&theme=dark&hide_border=true&background=0D1117&ring=FF762E&fire=FF762E&currStreakLabel=FF762E](https://streak-stats.demolab.com?user=mohittyagihere\&theme=dark\&hide_border=true\&background=0D1117\&ring=FF762E\&fire=FF762E\&currStreakLabel=FF762E)"/>
 
----
-
-## `09 / EXPERIENCE & LEARNING`
-
-- **Frontend Developer Intern · Pinnacle Labs** — 45-day internship (June–July 2026), working with HTML, CSS, and JavaScript on an e-commerce website.
-- **Deviathon 2.0** — qualified among the Top 80 teams at GLA University's technology hackathon (October 2026).
-- **NPTEL Elite** — Ethics in Engineering Practice, IIT Kharagpur / SWAYAM, 87%.
-- **Learning credentials** — TCS iON Generative AI Essentials and Cybersecurity Awareness; Google AI Agents with ADK; Deloitte technology and data analytics job simulations; HackerRank Java Basics.
+\</div>
 
 ---
 
-## `10 / FIND ME`
+## ◈ CONTRIBUTION GRAPH
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/mohittyagihere"><img src="https://img.shields.io/badge/GITHUB-0B1118?style=for-the-badge&logo=github&logoColor=EAF7FF" alt="GitHub"/></a>
-<a href="https://linkedin.com/in/mohittyagihere"><img src="https://img.shields.io/badge/LINKEDIN-0B1118?style=for-the-badge&logo=linkedin&logoColor=65DDEB" alt="LinkedIn"/></a>
-<a href="https://leetcode.com/u/mohittyagihere/"><img src="https://img.shields.io/badge/LEETCODE-0B1118?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode"/></a>
-<a href="mailto:mohittyagihere@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0B1118?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=mohittyagihere&bg_color=0D1117&color=FFFFFF&line=FF762E&point=FF762E&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=mohittyagihere\&bg_color=0D1117\&color=FFFFFF\&line=FF762E\&point=FF762E\&area=true\&hide_border=true)" width="100%"/>
 
-<br/><br/>
+\</div>
 
-**Have an interesting problem or a product worth building? Let's talk.**
+---
 
-<sub>Designed in dark mode. Built one commit at a time.</sub>
+## ◈ LEETCODE JOURNEY
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:123C4A,55:101B29,100:070A0F" width="100%" alt="Decorative closing wave"/>
+\<div align="center">
 
-</div>
+\<a href="[https://leetcode.com/u/mohittyagihere/](https://leetcode.com/u/mohittyagihere/)">
+\<img src="[https://leetcard.jacoblin.cool/mohittyagihere?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=0](https://leetcard.jacoblin.cool/mohittyagihere?theme=dark\&font=JetBrains%20Mono\&ext=heatmap\&border=0)" width="90%" alt="LeetCode statistics"/>
+\</a>
+
+\<br/>
+
+\<a href="[https://leetcode.com/u/mohittyagihere/](https://leetcode.com/u/mohittyagihere/)">
+\<img src="[https://img.shields.io/badge/VIEW%20LEETCODE%20PROFILE-FF762E?style=for-the-badge&logo=leetcode&logoColor=111111](https://img.shields.io/badge/VIEW%20LEETCODE%20PROFILE-FF762E?style=for-the-badge\&logo=leetcode\&logoColor=111111)"/>
+\</a>
+
+\</div>
+
+---
+
+## ◈ CURRENTLY FOCUSED ON
+
+\<div align="center">
+
+| DOMAIN   | CURRENT FOCUS              |
+| :------- | :------------------------- |
+| JAVA     | Writing better code        |
+| DSA      | Problem solving            |
+| WEB      | Full Stack Development     |
+| AI       | Learning and experimenting |
+| PROJECTS | Building useful things     |
+
+\</div>
+
+---
+
+\<div align="center">
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3000&pause=1000&color=FF762E&center=true&vCenter=true&width=600&height=55&lines=KEEP+BUILDING.;KEEP+LEARNING.;NEVER+STOP+IMPROVING](https://readme-typing-svg.demolab.com?font=Press+Start+2P\&size=13\&duration=3000\&pause=1000\&color=FF762E\&center=true\&vCenter=true\&width=600\&height=55\&lines=KEEP+BUILDING.;KEEP+LEARNING.;NEVER+STOP+IMPROVING)." alt="Developer mindset"/>
+
+\<br/>
+
+**Thanks for visiting my profile!**
+
+\<a href="[https://github.com/mohittyagihere](https://github.com/mohittyagihere)">
+\<img src="[https://img.shields.io/badge/CONNECT%20WITH%20ME-FF762E?style=for-the-badge&logo=github&logoColor=111111](https://img.shields.io/badge/CONNECT%20WITH%20ME-FF762E?style=for-the-badge\&logo=github\&logoColor=111111)"/>
+\</a>
+
+\<br/>\<br/>
+
+\<sub>Made with curiosity, consistency, and code.\</sub>
+
+**MOHIT TYAGI ©**
+
+\</div>
