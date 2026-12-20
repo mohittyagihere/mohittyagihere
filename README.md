@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/mohit-pixel.gif" width="100%" alt="Animated orange LED dot-matrix MOHIT TYAGI banner" />
+<img src="./assets/1797794704573.gif" width="100%" alt="Animated orange LED dot-matrix MOHIT TYAGI banner" />
 
 # Hey, I'm Mohit Tyagi!
 
