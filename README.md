@@ -1,7 +1,7 @@
  <div align="center">
 
 <!-- YOUR ORIGINAL ANIMATED GIF — KEEP THIS EXACT FILENAME -->
-<img src="./assets/1797794704573.gif" width="100%" alt="MOHIT TYAGI animated pixel LED banner" />
+<img src="1797794704573.gif" width="100%" alt="MOHIT TYAGI animated pixel LED banner" />
 
 <br/>
 
